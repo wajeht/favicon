@@ -3,7 +3,7 @@ module github.com/wajeht/favicon
 go 1.27.5
 
 require (
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.54
 	github.com/pressly/goose/v3 v3.30.2
 	golang.org/x/image v0.49.0
 )
