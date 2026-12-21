@@ -38,3 +38,4 @@ db.sqlite
 # Test coverage files
 *.coverprofile
 coverage.out
+.forgejo
