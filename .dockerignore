@@ -39,3 +39,4 @@ db.sqlite
 *.coverprofile
 coverage.out
 .forgejo
+.env.sops
