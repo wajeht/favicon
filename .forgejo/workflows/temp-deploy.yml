@@ -18,9 +18,9 @@ jobs:
 
   temp-deploy:
     needs: temp-build
-    uses: wajeht/docker-cd-deploy-workflow/.forgejo/workflows/temp-deploy.yml@b096e4dbb29a63bfb400ab7bda4e60e577754698 # v0.0.35
+    uses: wajeht/docker-cd-deploy-workflow/.forgejo/workflows/temp-deploy.yml@17bac16f60f53fe93675e305e15f750600674956
     with:
-      scripts-ref: b096e4dbb29a63bfb400ab7bda4e60e577754698 # v0.0.35
+      scripts-ref: 17bac16f60f53fe93675e305e15f750600674956
       app-path: apps/favicon
       service-name: favicon
       digest: ${{ needs.temp-build.outputs.digest }}
